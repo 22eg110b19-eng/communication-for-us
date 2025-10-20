@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Communication for Us</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>🌸 Communication for Us 🌸</h1>
+
+  <div class="options">
+    <button onclick="startASL()">✋ Deaf/Dumb (ASL → Text)</button>
+    <button onclick="startSpeechToText()">🗣️ Blind (Speech → Text)</button>
+    <button onclick="startTranslator()">🌍 Live Translator</button>
+  </div>
+
+  <div id="asl-section" style="display:none;">
+    <h2>✋ ASL Gesture Recognition</h2>
+    <video id="webcam" autoplay playsinline></video>
+    <p id="asl-output">Prediction: ...</p>
+    <button onclick="stopASL()">❌ Stop ASL</button>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
